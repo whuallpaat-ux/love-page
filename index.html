@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Farmacia - Ventas</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background-color: #f5f5f5;
+        }
+
+        .contenedor {
+            margin-top: 50px;
+        }
+
+        input, button {
+            padding: 10px;
+            margin: 5px;
+        }
+
+        button {
+            background-color: green;
+            color: white;
+            border: none;
+        }
+    </style>
+
+</head>
+<body>
+
+<div class="contenedor">
+    <h1>Sistema de Ventas 💊</h1>
+
+    <input type="text" id="producto" placeholder="Nombre del producto"><br>
+    <input type="number" id="precio" placeholder="Precio"><br>
+
+    <button onclick="calcular()">Registrar Venta</button>
+
+    <h2 id="resultado"></h2>
+</div>
+
+<script>
+    function calcular() {
+        let producto = document.getElementById("producto").value;
+        let precio = document.getElementById("precio").value;
+
+        if (producto === "" || precio === "") {
+            alert("Completa los datos");
+        } else {
+            document.getElementById("resultado").innerHTML =
+                "Producto: " + producto + " | Total: S/ " + precio;
+        }
+    }
+</script>
+
+</body>
+</html>
